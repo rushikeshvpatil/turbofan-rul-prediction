@@ -1,0 +1,4 @@
+Model,RMSE,MAE,NASA score
+Ridge,18.61,14.97,595.56
+RandomForest,19.89,14.09,1324.75
+LightGBM,18.67,13.38,988.05
